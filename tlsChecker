@@ -120,7 +120,7 @@ check_ssl() {
 }
 
 # --- Argument Parsing and Mode Selection ---
-HOSTS_FILE="hosts" # Default hosts file
+HOSTS_FILE="./tlsHosts" # Default hosts file
 
 HOW_TO_USE() {
   printf "${RED}Error: Invalid arguments.${NC}\n\n"
